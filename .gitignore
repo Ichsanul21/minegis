@@ -12,7 +12,7 @@ dist
 dist-ssr
 *.local
 .smoke
-shp/
+/shp/
 
 # Editor directories and files
 .vscode/*
