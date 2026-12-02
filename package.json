@@ -1,0 +1,53 @@
+{
+  "name": "minegis",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:shp": "node scripts/smoke-shp.mjs",
+    "brand:assets": "node scripts/brand-assets.mjs",
+    "proposal:shots": "node scripts/proposal-shots.mjs",
+    "proposal:portfolio": "node scripts/proposal-portfolio.mjs",
+    "proposal:qr": "node scripts/proposal-qr.mjs",
+    "proposal:legal": "node scripts/proposal-legal.mjs",
+    "proposal:pdf": "node scripts/proposal-pdf.mjs",
+    "proposal": "node scripts/proposal-portfolio.mjs && node scripts/proposal-qr.mjs && node scripts/proposal-legal.mjs && node scripts/proposal-shots.mjs && node scripts/proposal-pdf.mjs",
+    "data:penajam": "node scripts/penajam-extract.mjs && node scripts/penajam-convert.mjs && node scripts/penajam-filter.mjs && node scripts/penajam-eest.mjs && node scripts/penajam-persil.mjs"
+  },
+  "dependencies": {
+    "@arcgis/core": "^5.2.9",
+    "@turf/turf": "^7.4.0",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "shp-write": "^0.3.2",
+    "shpjs": "^6.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "node-unrar-js": "^2.0.2",
+    "playwright": "^1.65.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
