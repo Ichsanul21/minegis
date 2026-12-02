@@ -3,6 +3,8 @@ import { AppProvider, useApp } from './lib/context';
 import { ensureSettings } from './lib/db';
 import { ensureSeed, ensurePenajamData } from './lib/seed';
 import { Layout } from './components/Layout';
+import { AppGuards } from './components/AppGuards';
+import { BrandWatermark } from './components/BrandWatermark';
 import { DashboardPage } from './features/dashboard/DashboardPage';
 import { MapPage } from './features/map/MapPage';
 import { ShpPage } from './features/shp/ShpPage';
@@ -89,9 +91,11 @@ export default function App() {
   return (
     <ErrorBoundary>
       <AppProvider>
+        <AppGuards />
         <Layout>
           <Shell />
         </Layout>
+        <BrandWatermark />
       </AppProvider>
     </ErrorBoundary>
   );
